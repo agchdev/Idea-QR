@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+/* Altura completa y suavidad */
+html, body, #__next {
+  height: 100%;
+}
+* {
+  -webkit-tap-highlight-color: transparent;
+  scroll-behavior: smooth;
+}
+
+/* Mejora de inputs en iOS */
+input, textarea, button {
+  font: inherit;
+}
